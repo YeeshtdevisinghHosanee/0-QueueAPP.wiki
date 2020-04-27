@@ -71,7 +71,7 @@ The e-ticketing system is best suited for sole traders who do not have the finan
 
 **Additional resources on**: https://github.com/YeeshtdevisinghHosanee/0-QueueAPP
 1. More documentation in zipped file "Documentation.zip" on github
-1. The codes for the website is also uploaded on github under filename "0-QueueAPP_v1".
+1. The codes for the website is also uploaded on github under filename "0-QueueAPP_v1.zip".
 
 **More video guides on the following links:**
 
